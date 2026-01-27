@@ -295,7 +295,7 @@ const emailOptions = [
             boxShadow: `0 8px 32px ${alpha(theme.palette.primary.main, 0.08)}`,
             border: `1px solid ${alpha(theme.palette.divider, 0.1)}`,
             maxWidth: 800,
-            width: 700,
+            // width: 700,
             width: { xs: "100%", md: 700 },
             mx: "auto",
           }}

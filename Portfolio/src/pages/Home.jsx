@@ -165,7 +165,7 @@ function Home() {
               px: { xs: 2.5, md: 0.1 },
               py: { xs: 0.6, md: 1 },
               width: "fit-content",
-              width: { md: 200 },
+              // width: { md: 200 },
               borderRadius: 3,
               textTransform: "none",
               background: "linear-gradient(90deg, #1976d2, #9c27b0)",

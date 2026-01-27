@@ -26,7 +26,7 @@ const Education = () => {
         mx: "auto",
         mt: { xs: -9, md: -8 },
         marginTop: { xs: 0, md: -50 }, // Fixed: Remove excessive negative margin on mobile
-        marginTop: -10, // Fixed: Remove excessive negative margin on mobile
+        // marginTop: -10, // Fixed: Remove excessive negative margin on mobile
       }}
     >
       <Box 
