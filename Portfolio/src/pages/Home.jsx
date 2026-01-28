@@ -1,6 +1,6 @@
 import React from "react";
 import { Box, Typography, Button, Avatar } from "@mui/material";
-import profile from "../IMG/profile.jpg";
+import profile from "../IMG/Profile.jpg";
 import computer from "../IMG/mern.jpg";
 import Jayasuriya from "../IMG/Jayasuriya .pdf";
 
