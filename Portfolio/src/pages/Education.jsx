@@ -25,7 +25,7 @@ const Education = () => {
         maxWidth: 1300,
         mx: "auto",
         mt: { xs: -9, md: -8 },
-        marginTop: { xs: 0, md: -50 }, // Fixed: Remove excessive negative margin on mobile
+        marginTop: { xs: 0, md: -20 }, // Fixed: Remove excessive negative margin on mobile
         // marginTop: -10, // Fixed: Remove excessive negative margin on mobile
       }}
     >
@@ -33,7 +33,7 @@ const Education = () => {
         sx={{ 
           position: "relative", 
           zIndex: 1, 
-          mb: { xs: 4, md: 8 }, // Reduced bottom margin on mobile
+          mb: { xs: 7, md: 8 }, // Reduced bottom margin on mobile
           textAlign: "center" 
         }}
       >
@@ -49,6 +49,7 @@ const Education = () => {
             WebkitTextFillColor: "transparent",
             backgroundClip: "text",
             marginBottom: -4,
+            mb :{xs:0.5} ,
             animation: "shine 3s ease-in-out infinite",
             "@keyframes shine": {
               "0%, 100%": { backgroundPosition: "0% center" },

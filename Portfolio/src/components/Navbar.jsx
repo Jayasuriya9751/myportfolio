@@ -12,7 +12,6 @@ import {
   ListItemButton,
   ListItemIcon,
   ListItemText,
-  Divider,
   useTheme,
   useMediaQuery,
 } from "@mui/material";
@@ -90,9 +89,6 @@ export default function Navbar() {
           </ListItem>
         ))}
       </List>
-      
-    
-    
     </Box>
   );
 
@@ -102,11 +98,14 @@ export default function Navbar() {
         position="fixed" 
         elevation={2}
         sx={{ 
-          width: "100%",
-          left: 0,
-          right: 0,
-          // width: { xs: "1000px", md: "100%" },
-          backgroundColor:"#3b89c9ff",
+          backgroundColor: "#3b89c9ff",
+          // Mobile: full width, Desktop: fixed width
+          width: { xs: "100%", md: 1360 },
+          // Desktop positioning
+          left: { xs: 0, md: 7 },
+          right: { xs: 0, md: "auto" },
+          // Center on mobile, fixed position on desktop
+          mx: { xs: 0, md: 0 },
         }}
       >
         <Toolbar 
@@ -114,8 +113,9 @@ export default function Navbar() {
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            px: { xs: 2, sm: 3, md: 4 },
+            px: { xs: 0.4, sm: 3, md: 0.4 },
             minHeight: { xs: "56px", sm: "64px" },
+            // Desktop: full width of AppBar, Mobile: full width
             width: "100%",
           }}
         >
@@ -127,8 +127,9 @@ export default function Navbar() {
               fontSize: { xs: "1.1rem", sm: "1.2rem", md: "1.25rem" },
               whiteSpace: "nowrap",
               overflow: "hidden",
+              px: { xs: 0.4, sm: 3, md: 0.4 },
               textOverflow: "ellipsis",
-              maxWidth: { xs: "140px", sm: "none" }
+              maxWidth: { xs: "140px", sm: "none" },
             }}
           >
             Portfolio
@@ -148,6 +149,8 @@ export default function Navbar() {
                 display: "flex", 
                 gap: { xs: 1, sm: 1.5, md: 2 },
                 flexWrap: "nowrap",
+                // Move buttons slightly to the left for better alignment
+                mr: { md: 1 }
               }}
             >
               {navItems.map((item) => (
@@ -159,7 +162,7 @@ export default function Navbar() {
                     fontWeight: 500,
                     color: "white",
                     fontSize: { xs: "0.8rem", sm: "0.9rem", md: "1rem" },
-                    px: { xs: 1, sm: 1.5, md: 2 },
+                    px: { xs: 1, sm: 1.5, md: 1.8 },
                     py: 0.5,
                     minWidth: "auto",
                     whiteSpace: "nowrap",

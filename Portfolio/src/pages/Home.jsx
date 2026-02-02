@@ -13,9 +13,9 @@ function Home() {
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-     
+
         py: { xs: 1.0, md: 10 },
-        px: { xs: 1.2, sm: 2 },
+        px: { xs: 1.2, sm: 2, md: 3 },
         mt: { xs: -10, md: -9 },
       }}
     >
@@ -162,7 +162,7 @@ function Home() {
             sx={{
               mt: 0.5,
               fontSize: { xs: "0.7rem", md: "0.85rem" },
-              px: { xs: 2.5, md: 0.1 },
+              px: { xs: 2.5, md: 2.6 },
               py: { xs: 0.6, md: 1 },
               width: "fit-content",
               // width: { md: 200 },
@@ -216,9 +216,9 @@ function Home() {
             href={Jayasuriya}
             download="Jayasuriya_Resume.pdf"
             sx={{
-              fontSize: { xs: "0.7rem", md: "0.85rem" },
-              px: { xs: 0.4, md: 4 },
-              py: { xs: 0.6, md: 1 },
+              fontSize: { xs: "0.6rem", md: "0.85rem" },
+              px: { xs: 1, md: 4 },
+              py: { xs: 0.8, md: 1 },
               borderRadius: 3,
               textTransform: "none",
               background: "linear-gradient(90deg, #1976d2, #9c27b0)",
