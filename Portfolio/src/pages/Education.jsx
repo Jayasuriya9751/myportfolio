@@ -41,15 +41,14 @@ const Education = () => {
           variant="h2"
           fontWeight={900}
           sx={{
-            mb: 2,
+            // mb: 2,
             fontSize: { xs: "1.75rem", sm: "2.5rem", md: "3rem", lg: "3.5rem" }, // Smaller font on mobile
             background: "linear-gradient(90deg, #b319d2ff, #ddd3dfff, #f38021ff)",
             backgroundSize: "200% auto",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
             backgroundClip: "text",
-            marginBottom: -4,
-            mb :{xs:0.5} ,
+            mb :{xs:0.5, md:-4} ,
             animation: "shine 3s ease-in-out infinite",
             "@keyframes shine": {
               "0%, 100%": { backgroundPosition: "0% center" },
